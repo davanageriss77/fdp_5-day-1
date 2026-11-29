@@ -348,7 +348,7 @@ else:
         Invert image colours.
         """)
 
-     with col4:
+    with col4:
         st.markdown("""
         **10. RGB**
 
