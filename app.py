@@ -348,7 +348,20 @@ else:
         Invert image colours.
         """)
 
+ with col4:
+        st.markdown("""
+        **10. RGB**
 
+        Rotate an image by a selected angle.
+
+        **11. ResHAPE**
+
+        Change image dimensions.
+
+        **12. Version**
+
+        Invert image colours.
+        """)
 # --------------------------------------------------
 # FOOTER
 # --------------------------------------------------
