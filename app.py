@@ -1,4 +1,4 @@
-
+ 
 import streamlit as st
 from PIL import Image
 import io
@@ -348,7 +348,7 @@ else:
         Invert image colours.
         """)
 
- with col4:
+     with col4:
         st.markdown("""
         **10. RGB**
 
