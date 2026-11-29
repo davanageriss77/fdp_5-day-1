@@ -12,7 +12,11 @@ from image_processing import (
     contrast,
     rotation,
     resizing,
-    inversion
+    inversion,
+    RGB,
+    ReSHAPE,
+    Version
+    
 )
 
 
