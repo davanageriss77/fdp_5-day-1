@@ -14,7 +14,7 @@ from image_processing import (
     resizing,
     inversion,
     RGB,
-    ReSHAPE,
+    ResHAPE,
     Version
     
 )
